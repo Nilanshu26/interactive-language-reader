@@ -9,29 +9,7 @@ pdfjs.GlobalWorkerOptions.workerSrc = `//cdnjs.cloudflare.com/ajax/libs/pdf.js/$
 // Translation dictionary (English -> German)
 const translations = {
   "Hello": "Hallo",
-  "World": "Welt",
-  "PDF": "PDF-Dokument",
-  "interactive": "interaktiv",
-  "reader": "Leser",
-  "upload": "hochladen",
-  "click": "klicken",
-  "hover": "hovern",
-  "translation": "Übersetzung",
-  "a": "ein",
-  "the": "der/die/das",
-  "this": "dieser/diese/dieses",
-  "is": "ist",
-  "with": "mit",
-  "from": "von",
-  "to": "zu",
-  "and": "und",
-  "of": "von",
-  "in": "in",
-  "for": "für",
-  "on": "auf",
-  "at": "an",
-  "by": "bei",
-  "be": "sein"
+
 };
 
 function App() {
